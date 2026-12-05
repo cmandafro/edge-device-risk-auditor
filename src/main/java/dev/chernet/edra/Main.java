@@ -1,17 +1,15 @@
 package dev.chernet.edra;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        IO.println(String.format("Hello and welcome!"));
+import dev.chernet.edra.presentation.EdraApp;
+import javafx.application.Application;
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            IO.println("i = " + i);
-        }
+/**
+ * Launches the auditor. This class does not extend Application on purpose: Java refuses to start a
+ * main class that does when JavaFX is loaded from the class path, as it is in this build.
+ */
+public class Main {
+
+    public static void main(String[] args) {
+        Application.launch(EdraApp.class, args);
     }
 }
