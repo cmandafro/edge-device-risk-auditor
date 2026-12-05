@@ -42,3 +42,6 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# Local data and secrets: never commit
+*.db
+credentials.properties
