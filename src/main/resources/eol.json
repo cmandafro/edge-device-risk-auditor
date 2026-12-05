@@ -1,0 +1,50 @@
+[
+  {
+    "modelPrefix": "CISCO2911",
+    "endOfSale": "2017-12-09",
+    "endOfSwMaintenance": "2020-12-09",
+    "endOfVulnSupport": "2020-12-08",
+    "endOfSupport": "2022-12-31",
+    "source": "https://www.cisco.com/c/en/us/products/collateral/routers/2900-series-integrated-services-routers-isr/eos-eol-notice-c51-737831.html"
+  },
+  {
+    "modelPrefix": "ISR4331",
+    "endOfSale": "2023-11-07",
+    "endOfSwMaintenance": "2025-08-31",
+    "endOfVulnSupport": "2028-11-30",
+    "endOfSupport": "2028-11-30",
+    "source": "https://www.cisco.com/c/en/us/products/collateral/routers/4000-series-integrated-services-routers-isr/select-isr4k-series-platform-eol.html"
+  },
+  {
+    "modelPrefix": "WS-C3850-",
+    "endOfSale": "2020-10-30",
+    "endOfSwMaintenance": "2021-10-30",
+    "endOfVulnSupport": "2025-10-31",
+    "endOfSupport": "2025-10-31",
+    "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3850-series-switches/eos-eol-notice-c51-743072.html"
+  },
+  {
+    "modelPrefix": "WS-C3560X-",
+    "endOfSale": "2016-10-30",
+    "endOfSwMaintenance": "2017-10-30",
+    "endOfVulnSupport": "2019-10-30",
+    "endOfSupport": "2021-10-31",
+    "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3560-x-series-switches/eos-eol-notice-c51-736139.html"
+  },
+  {
+    "modelPrefix": "WS-C3560G-",
+    "endOfSale": "2013-01-30",
+    "endOfSwMaintenance": "2014-01-30",
+    "endOfVulnSupport": "2016-01-30",
+    "endOfSupport": "2018-01-31",
+    "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3750-series-switches/eol_c51-696372.html"
+  },
+  {
+    "modelPrefix": "WS-C3560E-",
+    "endOfSale": "2013-01-30",
+    "endOfSwMaintenance": "2014-01-30",
+    "endOfVulnSupport": "2016-01-30",
+    "endOfSupport": "2018-01-31",
+    "source": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3750-series-switches/eol_c51-696372.html"
+  }
+]
