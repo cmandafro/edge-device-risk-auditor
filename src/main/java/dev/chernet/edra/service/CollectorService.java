@@ -65,7 +65,16 @@ public class CollectorService {
             Arrays.fill(password, '\0');
         }
     }
-
+    /** Logs in once and runs "show version", throwing with the reason if the device cannot be used. */
+    public void testLogin(Device device) throws ScanException {
+        String username = credentials.usernameFor(device.credentialRef());
+        char[] password = credentials.passwordFor(device.credentialRef());
+        try {
+            exec(device, username, password, "show version");
+        } finally {
+            Arrays.fill(password, '\0');
+        }
+    }
     // Overridden in tests so the retry logic can be checked without a real device.
     DeviceSnapshot runCommands(Device device, String username, char[] password,
                                Consumer<ScanState> stateChanged) throws ScanException {
